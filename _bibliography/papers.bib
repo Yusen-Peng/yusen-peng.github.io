@@ -34,23 +34,25 @@
 
 @article{drip,
   title={VLVLM: Learning Variable Length Visual Tokens for Efficient Vision Language Models},
-  author={Yusen Peng and Tejas Naik and Valentin Hofmann and Yuki M Asano and Sachin Kumar†},
-  journal={Under Review; presented at COLM 2026 tokenization workshop},
+  author={Yusen Peng and Valentin Hofmann and Yuki M Asano and Sachin Kumar†},
+  journal={Under Review (CVPR 2027); presented at COLM 2026 tokenization workshop},
   year={2026},
   selected_sub={true},
   abbr={Under Review},
   code={https://github.com/Yusen-Peng/VLVLM},
+  website={https://yusen-peng.github.io/VLVLM-website},
   preview={DRIP-pipeline.png}
 }
 
 @article{SVD3,
   title={SVD^3: Singular Value Decomposition for Visual Geometry Model Compression},
   author={Yusen Peng and Haoxuan Wang and Jiachen Tao and Yan Yan†},
-  journal={Under Review},
+  journal={Under Review (IEEE FG 2027)},
   year={2026},
   selected_sub={true},
   abbr={Under Review},
-  pdf={SVD3_ACCV_draft.pdf},
+  arxiv={2612.00946},
+  pdf={https://arxiv.org/pdf/2612.00946},
   abstract={Recent feed-forward visual geometry models have demonstrated remarkable success in jointly predicting diverse geometric attributes --- including depth, camera pose, and point clouds --- within a single forward pass. Despite their strong performance, these models incur substantial computational cost: linear projections in both attention and MLP layers constitute the dominant bottleneck, accounting for the majority of FLOPs during inference. In this work, we revisit low-rank weight decomposition for visual geometry models via singular value decomposition (SVD), aiming to reduce computational complexity and accelerate inference. While SVD effectively reduces parameter count and FLOPs, we find that fixed-ratio compression is suboptimal, as the importance of singular values varies considerably across input samples. Motivated by this observation, we propose \textbf{SVD}, a training-free, data-adaptive compression framework for visual geometry models. SVD introduces an entropy-guided compression allocation strategy that adaptively decomposes linear layers into low-rank matrices, and a retention mapping module that assigns each input a discrete retention ratio under a predefined compute budget estimated on a calibration dataset. Extensive experiments demonstrate that SVD reduces inference cost by over 30% on both VGGT and Pi3, with significantly lower performance degradation compared to fixed-ratio compression baselines.},
   code={https://github.com/Yusen-Peng/SVD3},
   preview={SVD.png}
@@ -60,7 +62,7 @@
 @article{tsb-fcst,
   title={A Forecasting Odyssey: Charting the Billion-Scale Landscape of Time-Series Forecasting},
   author={Fan Yang and Yusen Peng and John Paparrizos†},
-  journal={Under Review},
+  journal={Under Review (ICLR 2027)},
   year={2026},
   selected_sub={true},
   abbr={Under Review},
@@ -93,10 +95,3 @@
   abbr={Ongoing Work},
 }
 
-@article{Med,
-  title={RL on analyzing longitudinal medical images for VLMs},
-  journal={Ongoing Work},
-  year={2026},
-  selected_pro={true},
-  abbr={Ongoing Work},
-}

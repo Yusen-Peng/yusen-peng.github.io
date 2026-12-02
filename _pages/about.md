@@ -6,7 +6,7 @@ subtitle: CSE PhD at The Ohio State University | multimodal LLM, ML Efficiency
 
 profile:
   align: right
-  image: SF_pic.jpg
+  image: hocking_hills.jpg
   hover_image: head_side.png
   image_circular: true
   more_info: >
