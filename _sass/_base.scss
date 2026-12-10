@@ -787,6 +787,25 @@ footer.sticky-bottom {
         }
       }
 
+      .research-topics {
+        padding: 0.5rem 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        .research-topic-badge {
+          display: inline-block;
+          background-color: rgba(var(--global-theme-color-rgb), 0.15);
+          color: var(--global-theme-color);
+          border: 1px solid var(--global-theme-color);
+          border-radius: 1.5rem;
+          padding: 0.25rem 0.75rem;
+          font-size: 0.875rem;
+          font-weight: 500;
+          white-space: nowrap;
+        }
+      }
+
       .links {
         a.btn {
           color: var(--global-text-color);

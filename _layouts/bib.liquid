@@ -185,6 +185,16 @@
       {{ entry.note | strip }}
     </div>
 
+    <!-- Research Topics -->
+    {% if entry.research_topics %}
+      <div class="research-topics">
+        {% assign topics = entry.research_topics | split: ',' %}
+        {% for topic in topics %}
+          <span class="research-topic-badge">{{ topic | strip }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
+
     <!-- Links/Buttons -->
     <div class="links">
       {% if entry.award %}
