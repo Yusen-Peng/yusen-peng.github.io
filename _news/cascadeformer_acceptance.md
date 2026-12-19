@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-**CascadeFormer** is accepted to ICPR 2026 - check out our poster in Lyon, France 🇫🇷!
+[CascadeFormer](https://link.springer.com/chapter/10.1007/978-3-032-31583-0_28) is accepted to ICPR 2026 - check out our poster in Lyon, France 🇫🇷!

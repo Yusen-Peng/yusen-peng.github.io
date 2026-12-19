@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-received $34,764 **University Fellowship** for my first-year PhD.
+received $34,764 [University Fellowship](https://gradsch.osu.edu/graduate-school-handbook-gsh/fellowship-guidelines-fg/graduate-school-fellowship-stipends) for my first-year PhD.

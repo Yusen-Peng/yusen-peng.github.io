@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-I will be attending COLM 2026 in SF and presenting **VLVLM** at the tokenization workshop 🌉!
+I will be attending COLM 2026 in SF and presenting [VLVLM](https://arxiv.org/abs/2612.06803) at the tokenization workshop 🌉!

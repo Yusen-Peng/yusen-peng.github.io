@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-**CE-Bench** is accepted to EMNLP blackbox workshop 2025.
+[CE-Bench](https://aclanthology.org/2025.blackboxnlp-1.1) is accepted to EMNLP blackbox workshop 2025.
